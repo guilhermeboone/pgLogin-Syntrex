@@ -74,12 +74,10 @@ const Login = () => {
           {/* Coluna com o ícone da página */}
           <Col>
             {/* ícone de login */}
-            <img src={Syntrex} alt="Logo da Syntrex" style={{ width: "600px" }} />
-          </Col>
-          {/* Coluna com os campos de login */}
-          <Col className="d-flex flex-column">
+            <h1 style={{color: "white", margin: "30px", fontSize: "40px"}}> Acessar sua conta </h1>
+
             <Form 
-              style={{ width: "75%", margin: "auto", textAlign: "center" }}
+              style={{ width: "30%", margin: "auto", textAlign: "center" }}
               // Utilizar o evento onSubmit pra envio do formulário
               // e o HandleSubmit vindo do hookForm
               onSubmit={handleSubmit(onSubmit,onError)}>
@@ -125,10 +123,10 @@ const Login = () => {
                 type="submit"
                 className="mb-5"
                 size="lg"
-                style={{ backgroundColor: "#28a745", borderColor: "#28a745" }} // verde customizado
+                style={{ backgroundColor: "#28a745", borderColor: "#28a745",  width: "100%" }} // verde customizado
                 
               >
-                Login
+                Entrar 
               </Button>
 
               {/* Alerta, caso haja algum erro */}
